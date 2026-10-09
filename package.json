@@ -1,0 +1,14 @@
+{
+  "name": "castle-tire-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node init && node build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dev": "node init && node serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
